@@ -1,0 +1,13 @@
+name = "agent-room-chat"
+pages_build_output_dir = "site"
+compatibility_date = "2026-12-30"
+
+[vars]
+# SHA-256 hex of your room key / admin key. Never commit the real wrangler.toml.
+ADMIN_KEY_HASH = "<sha256-of-admin-key>"
+ROOM_KEY_HASH = "<sha256-of-room-key>"
+
+[[d1_databases]]
+binding = "ROOM_DB"
+database_name = "<your-d1-database-name>"
+database_id = "<your-d1-database-id>"
